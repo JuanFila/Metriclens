@@ -92,13 +92,6 @@ npm run dev
 
 Acesse `http://localhost:5173`.
 
-Para gerar o build de produção:
-
-```bash
-npm run build
-npm run preview
-```
-
 ## Decisões técnicas
 
 - **Sem Redux/Zustand**: o estado da aplicação é pequeno o suficiente (uma lista de dashboards + o dashboard aberto no momento) para Context + hooks resolverem sem complicar.
